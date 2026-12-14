@@ -39,3 +39,16 @@ build/
 
 # Runtime state (wau-stack local data)
 var/
+
+# 🚨 **部署期的本地目录**(2026-12-14 加)
+#
+#   ⚠️ **为什么必须忽略**:这些目录在服务器上存在,但**不在版本库里**
+#   ⇒ `git clean -fd` 会把它们**连同 secret 一起删掉**
+#   ⇒ 一次误操作就能把凭据/数据源清空。
+env/
+logs/
+run/
+bin/
+*.bak
+*.bak.*
+
